@@ -38,3 +38,10 @@ Related SigmaOS **Data** repositories:
 - [SigmaOS-eda](../SigmaOS-eda/README.md) — SigmaOS exploratory data analysis & visualization
 - [SigmaOS-ml-dl](../SigmaOS-ml-dl/README.md) — SigmaOS machine learning & deep learning
 - [SigmaOS-notebooks](../SigmaOS-notebooks/README.md) — SigmaOS notebooks & experimentation
+
+## Commands
+
+`sigmaos-rdbms` — Database interoperability primitives.
+
+- `quote/parse`
+- State persists under `$XDG_STATE_HOME/sigmaos/` or `$XDG_CONFIG_HOME/sigmaos/`.
