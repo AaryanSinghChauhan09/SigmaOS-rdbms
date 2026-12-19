@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rdbms-maintenance
-description: Maintain SigmaOS-rdbms (sigmaos): Maintain SigmaOS-rdbms implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-rdbms (sigmaos): Maintain SigmaOS-rdbms implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-rdbms Maintenance & Parity Skill
