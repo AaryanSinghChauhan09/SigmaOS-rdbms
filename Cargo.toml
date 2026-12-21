@@ -3,7 +3,7 @@ name = "sigmaos-rdbms"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: rdbms"
+description = "sigmaos-rdbms CLI â quote identifiers / parse conn strings"
 
 [dependencies]
 
