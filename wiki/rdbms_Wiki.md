@@ -1,6 +1,6 @@
 # SigmaOS-rdbms Component Wiki
 
-SigmaOS SigmaOS-rdbms component
+sigmaos-rdbms CLI — quote identifiers / parse conn strings
 
 ## Overview
 
