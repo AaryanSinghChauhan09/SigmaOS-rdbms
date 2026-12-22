@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** RDBMS compatibility layer for SigmaOS with database management and query execution
+- **Description:** sigmaos-rdbms CLI — quote identifiers / parse conn strings
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `rdbms` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
