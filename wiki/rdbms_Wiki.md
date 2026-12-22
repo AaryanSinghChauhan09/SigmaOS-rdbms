@@ -6,7 +6,7 @@ sigmaos-rdbms CLI — quote identifiers / parse conn strings
 
 SigmaOS-rdbms is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-rdbms`
 
 **Depends on:** (none)
 
