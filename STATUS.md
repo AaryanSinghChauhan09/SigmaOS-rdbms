@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** sigmaos-rdbms CLI — quote identifiers / parse conn strings
+- **Description:** Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `rdbms` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

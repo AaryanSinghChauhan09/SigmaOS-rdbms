@@ -1,6 +1,6 @@
 [component]
 name = "rdbms"
-description = "sigmaos-rdbms CLI — quote identifiers / parse conn strings"
+description = "Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing"
 id = "sigmaos-rdbms"
 kind = "component"
 license = "GPL-3.0-or-later"

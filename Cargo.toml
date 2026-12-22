@@ -3,7 +3,7 @@ name = "sigmaos-rdbms"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "sigmaos-rdbms CLI — quote identifiers / parse conn strings"
+description = "Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing"
 
 [dependencies]
 

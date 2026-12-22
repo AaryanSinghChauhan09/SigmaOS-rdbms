@@ -1,11 +1,9 @@
 # SigmaOS-rdbms
 
-SigmaOS component: **rdbms**.
+Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing
 
-## Overview
-
-Part of the SigmaOS modular component ecosystem. Built with Rust, following SOLID
-principles, modularity, fail-fast error handling, and secure defaults.
+SigmaOS component built with Rust, following SOLID principles, modularity,
+fail-fast error handling, and secure defaults.
 
 ## Structure
 
@@ -32,12 +30,12 @@ Wiki documentation is available in the SigmaOS Wiki Staging repository:
 
 Related SigmaOS **Data** repositories:
 
-- [SigmaOS-bigdata](https://github.com/AaryanSinghChauhan09/SigmaOS-bigdata) — SigmaOS Big Data & distributed computing
-- [SigmaOS-bi-analytics](https://github.com/AaryanSinghChauhan09/SigmaOS-bi-analytics) — SigmaOS BI & analytics platforms
-- [SigmaOS-data-wrangling](https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling) — SigmaOS data wrangling & ETL
-- [SigmaOS-eda](https://github.com/AaryanSinghChauhan09/SigmaOS-eda) — SigmaOS exploratory data analysis & visualization
-- [SigmaOS-ml-dl](https://github.com/AaryanSinghChauhan09/SigmaOS-ml-dl) — SigmaOS machine learning & deep learning
-- [SigmaOS-notebooks](https://github.com/AaryanSinghChauhan09/SigmaOS-notebooks) — SigmaOS notebooks & experimentation
+- [SigmaOS-bigdata](https://github.com/AaryanSinghChauhan09/SigmaOS-bigdata) — Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store
+- [SigmaOS-bi-analytics](https://github.com/AaryanSinghChauhan09/SigmaOS-bi-analytics) — Business intelligence metrics and dashboards — count/sum/avg/min/max/group-by aggregations over JSON record datasets
+- [SigmaOS-data-wrangling](https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling) — ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records
+- [SigmaOS-eda](https://github.com/AaryanSinghChauhan09/SigmaOS-eda) — sigmaos-eda CLI — summarize a CSV file
+- [SigmaOS-ml-dl](https://github.com/AaryanSinghChauhan09/SigmaOS-ml-dl) — Foundational ML primitives — linear regression with batch gradient descent, feature standardization, and regression metrics
+- [SigmaOS-notebooks](https://github.com/AaryanSinghChauhan09/SigmaOS-notebooks) — sigmaos-notebooks — Notebooks for SigmaOS
 
 ## Commands
 

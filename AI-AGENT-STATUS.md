@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-rdbms
-- **Description:** sigmaos-rdbms CLI — quote identifiers / parse conn strings
+- **Description:** Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing
 - **Implementation:** Rust — 2 source file(s), ~293 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: sync component description from manifest across doc surfaces (2026-12-22)
-- **Working tree:** 3 uncommitted change(s)
+- **Last commit:** docs: sync component contract provides and agent status (2026-12-22)
+- **Working tree:** 6 uncommitted change(s)
 
 ## Connection status
 

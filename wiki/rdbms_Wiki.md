@@ -1,10 +1,10 @@
 # SigmaOS-rdbms Component Wiki
 
-sigmaos-rdbms CLI — quote identifiers / parse conn strings
+Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing
 
 ## Overview
 
-SigmaOS-rdbms is a SigmaOS component. **Kind:** component · **Category:** sigmaos
+Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing . **Kind:** component · **Category:** sigmaos
 
 **Provides:** `sigmaos-rdbms`
 

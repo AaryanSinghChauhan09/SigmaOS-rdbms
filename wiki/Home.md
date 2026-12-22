@@ -1,10 +1,10 @@
 # SigmaOS-rdbms
 
-sigmaos-rdbms CLI — quote identifiers / parse conn strings.
+Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing.
 
 ## Overview
 
-`SigmaOS-rdbms` — sigmaos-rdbms CLI — quote identifiers / parse conn strings. It follows the fleet-wide
+`SigmaOS-rdbms` — Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
