@@ -1,5 +1,5 @@
 [component]
-name = "rdbms"
+name = "SigmaOS-rdbms"
 description = "Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing"
 id = "sigmaos-rdbms"
 kind = "component"
