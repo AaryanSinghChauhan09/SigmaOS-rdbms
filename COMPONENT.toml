@@ -15,4 +15,4 @@ provides = ["sigmaos-rdbms"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
